@@ -3,8 +3,8 @@
   'use strict';
 
   /* ===== CONFIGURAÇÃO (único lugar para trocar número e mensagens) ===== */
-  var WA_NUMBER = '5512988173937';          // formato internacional, só dígitos
-  var WA_DISPLAY = '+55 12 98817-3937';     // como aparece na página
+  var WA_NUMBER = '5512983068800';          // formato internacional, só dígitos
+  var WA_DISPLAY = '+55 12 98306-8800';     // como aparece na página
   var GA_ID = '';                           // opcional: ex. 'G-XXXXXXXXXX' (vazio = não carrega gtag)
   var WA_MESSAGES = {
     hero: 'Oi! Vi o site da Conecta Guará e quero ver o protótipo da página do meu negócio.',
